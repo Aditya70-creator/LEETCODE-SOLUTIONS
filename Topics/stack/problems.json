@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-02T17:45:27.722Z",
+  "updatedAt": "2026-12-02T17:46:03.490Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "74e515bff8ac4307725f7112164bdc96aeef7c92",
           "lastSyncedAt": "2026-12-02T17:42:44.489Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "85",
+      "title": "Maximal Rectangle",
+      "slug": "maximal-rectangle",
+      "problemName": "0085-maximal-rectangle",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+      "folderPath": "0085-maximal-rectangle/",
+      "readmePath": "0085-maximal-rectangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0085-maximal-rectangle.java",
+          "path": "0085-maximal-rectangle/0085-maximal-rectangle.java",
+          "sha": "927ef75bb3745393a8f5c1b47f0d37c3ccd16023",
+          "lastSyncedAt": "2026-12-02T17:46:03.490Z"
         }
       ]
     },
