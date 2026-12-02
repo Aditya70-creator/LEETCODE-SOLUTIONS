@@ -5,8 +5,28 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-02T17:42:13.644Z",
+  "updatedAt": "2026-12-02T17:43:04.586Z",
   "problems": [
+    {
+      "frontendId": "100",
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "problemName": "0100-same-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+      "folderPath": "0100-same-tree/",
+      "readmePath": "0100-same-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0100-same-tree.java",
+          "path": "0100-same-tree/0100-same-tree.java",
+          "sha": "14c134b4c7cdb33508a8195159e46b0e88671ddd",
+          "lastSyncedAt": "2026-12-02T17:43:04.586Z"
+        }
+      ]
+    },
     {
       "frontendId": "101",
       "title": "Symmetric Tree",
