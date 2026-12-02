@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T17:41:53.712Z",
+  "updatedAt": "2026-12-02T17:42:31.129Z",
   "problems": [
     {
       "frontendId": "41",
@@ -24,6 +24,26 @@
           "path": "0041-first-missing-positive/0041-first-missing-positive.java",
           "sha": "2f59e580b3ce7ee8feb3373ea95c5671dcddbc0f",
           "lastSyncedAt": "2026-12-02T17:39:47.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0141-linked-list-cycle.java",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.java",
+          "sha": "51c04735209c43180cf1da1dd1e9bd14e164b3c4",
+          "lastSyncedAt": "2026-12-02T17:42:31.129Z"
         }
       ]
     },
