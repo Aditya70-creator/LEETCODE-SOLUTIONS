@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-02T17:46:41.497Z",
+  "updatedAt": "2026-12-02T17:48:26.558Z",
   "problems": [
     {
       "frontendId": "85",
@@ -24,6 +24,26 @@
           "path": "0085-maximal-rectangle/0085-maximal-rectangle.java",
           "sha": "927ef75bb3745393a8f5c1b47f0d37c3ccd16023",
           "lastSyncedAt": "2026-12-02T17:46:03.490Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "problemName": "0121-best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "folderPath": "0121-best-time-to-buy-and-sell-stock/",
+      "readmePath": "0121-best-time-to-buy-and-sell-stock/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0121-best-time-to-buy-and-sell-stock.java",
+          "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
+          "sha": "d802da5254e70830e6a106b925782afda8684897",
+          "lastSyncedAt": "2026-12-02T17:48:26.558Z"
         }
       ]
     },
