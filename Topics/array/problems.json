@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:48:09.610Z",
+  "updatedAt": "2026-12-02T17:48:16.762Z",
   "problems": [
     {
       "frontendId": "4",
@@ -324,6 +324,26 @@
           "path": "0228-summary-ranges/0228-summary-ranges.java",
           "sha": "fa6be0e14763df6f106acbcf0fed300ec26c92be",
           "lastSyncedAt": "2026-12-02T17:39:45.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "0238-product-of-array-except-self/",
+      "readmePath": "0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0238-product-of-array-except-self.java",
+          "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.java",
+          "sha": "07b0de4f571843f3849fc8d8ae62f879882ec697",
+          "lastSyncedAt": "2026-12-02T17:48:16.762Z"
         }
       ]
     },
