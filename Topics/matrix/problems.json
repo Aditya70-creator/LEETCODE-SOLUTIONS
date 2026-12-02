@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-02T17:40:30.655Z",
+  "updatedAt": "2026-12-02T17:44:56.144Z",
   "problems": [
     {
       "frontendId": "463",
@@ -24,6 +24,26 @@
           "path": "0463-island-perimeter/0463-island-perimeter.java",
           "sha": "75b4cf2b4af9e76dc25f1a384cb66639b803138a",
           "lastSyncedAt": "2026-12-02T17:40:30.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3882-minimum-xor-path-in-a-grid.java",
+          "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
+          "sha": "a12a2beb442604db53f645549c1ab9060379534e",
+          "lastSyncedAt": "2026-12-02T17:44:56.144Z"
         }
       ]
     }
