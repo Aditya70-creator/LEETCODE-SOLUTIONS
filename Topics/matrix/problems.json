@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-02T17:44:56.144Z",
+  "updatedAt": "2026-12-02T17:46:03.490Z",
   "problems": [
+    {
+      "frontendId": "85",
+      "title": "Maximal Rectangle",
+      "slug": "maximal-rectangle",
+      "problemName": "0085-maximal-rectangle",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+      "folderPath": "0085-maximal-rectangle/",
+      "readmePath": "0085-maximal-rectangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0085-maximal-rectangle.java",
+          "path": "0085-maximal-rectangle/0085-maximal-rectangle.java",
+          "sha": "927ef75bb3745393a8f5c1b47f0d37c3ccd16023",
+          "lastSyncedAt": "2026-12-02T17:46:03.490Z"
+        }
+      ]
+    },
     {
       "frontendId": "463",
       "title": "Island Perimeter",
