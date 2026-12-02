@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-02T17:46:03.490Z",
+  "updatedAt": "2026-12-02T17:46:41.497Z",
   "problems": [
     {
       "frontendId": "85",
@@ -24,6 +24,26 @@
           "path": "0085-maximal-rectangle/0085-maximal-rectangle.java",
           "sha": "927ef75bb3745393a8f5c1b47f0d37c3ccd16023",
           "lastSyncedAt": "2026-12-02T17:46:03.490Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "slug": "binary-tree-maximum-path-sum",
+      "problemName": "0124-binary-tree-maximum-path-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "folderPath": "0124-binary-tree-maximum-path-sum/",
+      "readmePath": "0124-binary-tree-maximum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0124-binary-tree-maximum-path-sum.java",
+          "path": "0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.java",
+          "sha": "356a41c77be5b1ecb51f4272f901a522b24d4bcc",
+          "lastSyncedAt": "2026-12-02T17:46:41.497Z"
         }
       ]
     },
