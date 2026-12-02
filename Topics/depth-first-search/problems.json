@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-02T17:36:32.889Z",
+  "updatedAt": "2026-12-02T17:37:03.521Z",
   "problems": [
     {
       "frontendId": "112",
@@ -24,6 +24,26 @@
           "path": "0112-path-sum/0112-path-sum.java",
           "sha": "0c1bb755d3fa80a60118c5bb27b4ad129f3a5374",
           "lastSyncedAt": "2026-12-02T17:36:32.889Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "463",
+      "title": "Island Perimeter",
+      "slug": "island-perimeter",
+      "problemName": "0463-island-perimeter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/island-perimeter/",
+      "folderPath": "0463-island-perimeter/",
+      "readmePath": "0463-island-perimeter/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0463-island-perimeter.java",
+          "path": "0463-island-perimeter/0463-island-perimeter.java",
+          "sha": "75b4cf2b4af9e76dc25f1a384cb66639b803138a",
+          "lastSyncedAt": "2026-12-02T17:37:03.521Z"
         }
       ]
     }
