@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:53:47.986Z",
+  "updatedAt": "2026-12-02T17:54:17.761Z",
   "problems": [
     {
       "frontendId": "1",
@@ -743,7 +743,7 @@
           "filename": "3882-minimum-xor-path-in-a-grid.java",
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
           "sha": "a12a2beb442604db53f645549c1ab9060379534e",
-          "lastSyncedAt": "2026-12-02T17:44:56.144Z"
+          "lastSyncedAt": "2026-12-02T17:54:17.761Z"
         }
       ]
     }
