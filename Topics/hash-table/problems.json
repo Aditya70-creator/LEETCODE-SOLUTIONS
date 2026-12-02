@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T17:45:39.458Z",
+  "updatedAt": "2026-12-02T17:46:17.604Z",
   "problems": [
     {
       "frontendId": "41",
@@ -24,6 +24,26 @@
           "path": "0041-first-missing-positive/0041-first-missing-positive.java",
           "sha": "2f59e580b3ce7ee8feb3373ea95c5671dcddbc0f",
           "lastSyncedAt": "2026-12-02T17:39:47.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "0073-set-matrix-zeroes/",
+      "readmePath": "0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0073-set-matrix-zeroes.java",
+          "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.java",
+          "sha": "3f6b7471d41c8319a515ea24fa114e6eb4be4d3c",
+          "lastSyncedAt": "2026-12-02T17:46:17.604Z"
         }
       ]
     },
