@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T17:49:17.978Z",
+  "updatedAt": "2026-12-02T17:50:19.991Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0041-first-missing-positive.java",
           "path": "0041-first-missing-positive/0041-first-missing-positive.java",
           "sha": "2f59e580b3ce7ee8feb3373ea95c5671dcddbc0f",
-          "lastSyncedAt": "2026-12-02T17:39:47.923Z"
+          "lastSyncedAt": "2026-12-02T17:50:19.991Z"
         }
       ]
     },
