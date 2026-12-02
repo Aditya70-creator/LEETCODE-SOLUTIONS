@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:42:04.537Z",
+  "updatedAt": "2026-12-02T17:42:25.295Z",
   "problems": [
     {
       "frontendId": "35",
@@ -264,6 +264,26 @@
           "path": "0561-array-partition/0561-array-partition.java",
           "sha": "e7441b8dbe37c1479528c3c825a0913016c3c20a",
           "lastSyncedAt": "2026-12-02T17:40:21.299Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3105",
+      "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+      "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "problemName": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/",
+      "folderPath": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/",
+      "readmePath": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray.java",
+          "path": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.java",
+          "sha": "8a363bf844cdf37a94bf6a8f19673de81b73386a",
+          "lastSyncedAt": "2026-12-02T17:42:25.295Z"
         }
       ]
     },
