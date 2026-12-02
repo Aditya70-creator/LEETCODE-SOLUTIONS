@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T17:43:24.990Z",
+  "updatedAt": "2026-12-02T17:43:36.345Z",
   "problems": [
     {
       "frontendId": "41",
@@ -84,6 +84,26 @@
           "path": "0202-happy-number/0202-happy-number.java",
           "sha": "bf0e9d07981aa1a4744c52316737efdf60683bd6",
           "lastSyncedAt": "2026-12-02T17:43:24.990Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0217-contains-duplicate.java",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.java",
+          "sha": "184e3b5a631a44ad2dc45650d1208c66e2935c1d",
+          "lastSyncedAt": "2026-12-02T17:43:36.345Z"
         }
       ]
     },
