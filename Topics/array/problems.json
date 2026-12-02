@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:44:56.144Z",
+  "updatedAt": "2026-12-02T17:45:11.694Z",
   "problems": [
     {
       "frontendId": "35",
@@ -84,6 +84,26 @@
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.java",
           "sha": "435f520a695e9f04c74ed7b01040254990c2c850",
           "lastSyncedAt": "2026-12-02T17:43:46.355Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "0152-maximum-product-subarray/",
+      "readmePath": "0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0152-maximum-product-subarray.java",
+          "path": "0152-maximum-product-subarray/0152-maximum-product-subarray.java",
+          "sha": "bbba434c87dce913211547a5a5859c5751d049f2",
+          "lastSyncedAt": "2026-12-02T17:45:11.694Z"
         }
       ]
     },
