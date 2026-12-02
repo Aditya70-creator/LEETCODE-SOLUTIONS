@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:37:16.902Z",
+  "updatedAt": "2026-12-02T17:38:03.290Z",
   "problems": [
     {
       "frontendId": "41",
@@ -24,6 +24,26 @@
           "path": "0041-first-missing-positive/0041-first-missing-positive.java",
           "sha": "2f59e580b3ce7ee8feb3373ea95c5671dcddbc0f",
           "lastSyncedAt": "2026-12-02T17:35:52.412Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "0169-majority-element/0169-majority-element.java",
+          "sha": "22e1e11faca1a4e3416b7f837a745521d10b7e8e",
+          "lastSyncedAt": "2026-12-02T17:38:03.290Z"
         }
       ]
     },
