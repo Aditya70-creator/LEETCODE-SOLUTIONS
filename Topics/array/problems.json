@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-02T17:35:45.598Z",
+  "problems": [
+    {
+      "frontendId": "228",
+      "title": "Summary Ranges",
+      "slug": "summary-ranges",
+      "problemName": "0228-summary-ranges",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/summary-ranges/",
+      "folderPath": "0228-summary-ranges/",
+      "readmePath": "0228-summary-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0228-summary-ranges.java",
+          "path": "0228-summary-ranges/0228-summary-ranges.java",
+          "sha": "fa6be0e14763df6f106acbcf0fed300ec26c92be",
+          "lastSyncedAt": "2026-12-02T17:35:45.598Z"
+        }
+      ]
+    }
+  ]
+}
