@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:41:53.712Z",
+  "updatedAt": "2026-12-02T17:42:04.537Z",
   "problems": [
     {
       "frontendId": "35",
@@ -104,6 +104,26 @@
           "path": "0228-summary-ranges/0228-summary-ranges.java",
           "sha": "fa6be0e14763df6f106acbcf0fed300ec26c92be",
           "lastSyncedAt": "2026-12-02T17:39:45.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0283-move-zeroes.java",
+          "path": "0283-move-zeroes/0283-move-zeroes.java",
+          "sha": "0db9250dc28d4caaec3a94755cf4df8ab9c1919d",
+          "lastSyncedAt": "2026-12-02T17:42:04.537Z"
         }
       ]
     },
