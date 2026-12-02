@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T17:38:45.148Z",
+  "updatedAt": "2026-12-02T17:38:49.954Z",
   "problems": [
     {
       "frontendId": "58",
@@ -64,6 +64,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "02bb1f845ff55adcae0d04053226050f73908fb3",
           "lastSyncedAt": "2026-12-02T17:37:47.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2243",
+      "title": "Calculate Digit Sum of a String",
+      "slug": "calculate-digit-sum-of-a-string",
+      "problemName": "2243-calculate-digit-sum-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/",
+      "folderPath": "2243-calculate-digit-sum-of-a-string/",
+      "readmePath": "2243-calculate-digit-sum-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2243-calculate-digit-sum-of-a-string.java",
+          "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.java",
+          "sha": "76e9d8039d96b3396ea388327058c854b4058a0e",
+          "lastSyncedAt": "2026-12-02T17:38:49.954Z"
         }
       ]
     }
