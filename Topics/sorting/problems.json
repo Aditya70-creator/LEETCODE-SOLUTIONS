@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-04T02:31:14.817Z",
+  "updatedAt": "2026-12-04T02:31:20.295Z",
   "problems": [
     {
       "frontendId": "88",
@@ -163,7 +163,7 @@
           "filename": "0506-relative-ranks.java",
           "path": "0506-relative-ranks/0506-relative-ranks.java",
           "sha": "461edd4675684dc051ea87a391eab19721c363ef",
-          "lastSyncedAt": "2026-12-02T17:50:36.557Z"
+          "lastSyncedAt": "2026-12-04T02:31:20.295Z"
         }
       ]
     },
