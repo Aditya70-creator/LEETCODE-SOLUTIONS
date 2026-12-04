@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 66 | 51 | 11 | 4 |
+| 67 | 52 | 11 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 15 days | 32 days | 62 |
+| 16 days | 32 days | 63 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
@@ -27,20 +26,21 @@
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 56% |
-| Hash Table | 13 | 20% |
+| Array | 37 | 55% |
+| Hash Table | 13 | 19% |
+| Two Pointers | 13 | 19% |
 | Math | 12 | 18% |
-| Two Pointers | 12 | 18% |
 | Binary Tree | 10 | 15% |
 | Depth-First Search | 10 | 15% |
 | Sorting | 10 | 15% |
+| String | 10 | 15% |
 | Tree | 10 | 15% |
-| String | 9 | 14% |
 | Binary Search | 8 | 12% |
 
 ## Topics
@@ -80,10 +80,10 @@
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 9 |
+| [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 10 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 12 |
+| [Two Pointers](Topics/two-pointers/) | 13 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
