@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-02T17:57:02.747Z",
+  "updatedAt": "2026-12-04T02:30:22.622Z",
   "problems": [
     {
       "frontendId": "26",
@@ -244,6 +244,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
           "sha": "72c48e835769fdc05b19f43cebb54903c59918f5",
           "lastSyncedAt": "2026-12-02T17:51:51.410Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "91c1ee197c009020dbb8c663e9b4661c0db8e901",
+          "lastSyncedAt": "2026-12-04T02:30:22.622Z"
         }
       ]
     }
