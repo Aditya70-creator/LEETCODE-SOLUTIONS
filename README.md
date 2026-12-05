@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 67 | 52 | 11 | 4 |
+| 68 | 52 | 12 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 16 days | 32 days | 63 |
+| 17 days | 32 days | 64 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
@@ -27,15 +26,16 @@
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
+| 2026-12-05 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 55% |
+| Array | 37 | 54% |
 | Hash Table | 13 | 19% |
+| Math | 13 | 19% |
 | Two Pointers | 13 | 19% |
-| Math | 12 | 18% |
 | Binary Tree | 10 | 15% |
 | Depth-First Search | 10 | 15% |
 | Sorting | 10 | 15% |
@@ -69,13 +69,13 @@
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
-| [Math](Topics/math/) | 12 |
+| [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 10 |
